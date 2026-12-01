@@ -1,0 +1,20 @@
+{
+  "name": "research-sprint-marketplace",
+  "interface": {
+    "displayName": "Research Sprint"
+  },
+  "plugins": [
+    {
+      "name": "research-sprint",
+      "source": {
+        "source": "local",
+        "path": "./plugins/research-sprint"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Research"
+    }
+  ]
+}

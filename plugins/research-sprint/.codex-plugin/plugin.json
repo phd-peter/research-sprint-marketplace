@@ -1,0 +1,25 @@
+{
+  "name": "research-sprint",
+  "version": "0.1.0",
+  "description": "REE-inspired autonomous research loop harness with encrypted sealed hold-out grading, version snapshots, and checkpoint evaluation for macOS/Linux.",
+  "author": {
+    "name": "phd-peter"
+  },
+  "homepage": "https://github.com/phd-peter/research-sprint-marketplace",
+  "repository": "https://github.com/phd-peter/research-sprint-marketplace",
+  "keywords": ["codex", "claude", "ree", "research", "autonomous", "benchmark", "sealed-eval"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "자율 연구 스프린트 (REE Harness)",
+    "shortDescription": "가설→실험→로그→스냅샷 자율 루프와 암호화 봉인 채점을 실행합니다.",
+    "longDescription": "TokenWave REE의 자율 연구 프로토콜을 로컬 워크스페이스에 이식합니다. 스타터 기준선에서 출발해 지정 시간 동안 에이전트가 methods/main/만 자율 개선하고, 종료 후 암호화된 봉인 데이터셋으로 최종본과 중간 체크포인트를 자동 채점합니다.",
+    "developerName": "phd-peter",
+    "category": "Research",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "새 자율 연구 스프린트 폴더를 초기화해 주세요.",
+      "봉인 테스트셋을 암호화하고 Starter 기준선을 실측한 뒤 30분 자율 실험을 돌려 주세요.",
+      "최근 스프린트의 봉인 채점 결과와 과적합 여부를 요약해 주세요."
+    ]
+  }
+}
